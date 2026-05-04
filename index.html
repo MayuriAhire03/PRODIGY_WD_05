@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Title -->
+    <h1>🌦 Weather App</h1>
+
+    <!-- Input Section -->
+    <div class="search-box">
+        <input type="text" id="city" placeholder="Enter city (e.g. Pune,IN)">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <!-- Example -->
+    <p class="example">Example: Pune,IN | Mumbai,IN | Delhi,IN</p>
+
+    <!-- Weather Card -->
+    <div id="weather" class="weather-card">
+
+        <div id="icon">🌤</div>
+
+        <h2 id="cityName">--</h2>
+
+        <div class="info">
+            <p id="temp">Temperature</p>
+            <p id="desc">Description</p>
+            <p id="humidity">Humidity</p>
+            <p id="wind">Wind Speed</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
